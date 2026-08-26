@@ -1,6 +1,6 @@
-#CS 121 Project 1: Linux, vim, and git
+# CS 121 Project 1: Linux, vim, and git
 
-##Introduction
+## Introduction
 
 Adithya Ganesan
 
@@ -9,6 +9,6 @@ college class works.
 
 One interesting thing about me is that I am fluent in four languages. 
 
-##Description
+## Description
 This project includes a program that asks the user their name and greets them. The program is built with Java.
 
