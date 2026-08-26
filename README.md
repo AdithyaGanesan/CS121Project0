@@ -1,3 +1,2 @@
-# CS121Project0
+# CS121Project1
 Demo Project
-Hello World
