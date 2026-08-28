@@ -10,5 +10,15 @@ college class works.
 One interesting thing about me is that I am fluent in four languages. 
 
 ## Description
-This project includes a program that asks the user their name and greets them. The program is built with Java.
+This project includes a program that asks the user their name and greets them. 
+This project includes a program that asks the user for two legs of a right triangle and calculates the hypotenuse. 
+
+Both programs are built with java. 
+
+## Code Sample
+A core part of this project is the Java Scanner class. 
+```
+    Scanner scanner =  new Scanner(System.in);
+    String input = scanner.nextLine();
+```
 
