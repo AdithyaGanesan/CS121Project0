@@ -13,7 +13,7 @@ One interesting thing about me is that I am fluent in four languages.
 This project includes a program that asks the user their name and greets them. 
 This project includes a program that asks the user for two legs of a right triangle and calculates the hypotenuse. 
 
-Both programs are built with java. 
+Both programs are built with Java. 
 
 ## Code Sample
 A core part of this project is the Java Scanner class. 
